@@ -1,0 +1,206 @@
+/* Configuración General */
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* RETO 1: Cambia estos valores y observa el resultado*/
+    gap: 30px;
+    background-color: #f5f0f0;
+}
+
+/* Tarjeta Principal */
+.card-perfil {
+    background: #ffffff;
+    max-width: 450px;
+    width: 100%;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    /* RETO 2: Cambiar el redondeado de las esquinas y observa el resultado (p.ej: 0px o 30px) */
+    border-radius: 12px;
+}
+
+/* Cabecera del Perfil */
+.header-perfil {
+    /* RETO 3: Intenta cambiar la alineación y demás valores */
+    text-align: center;
+    border-bottom: 1px solid #e4e6eb;
+    padding-bottom: 20px;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border: 3px solid #007bff;
+    /* RETO 4: Convertir la foto en un círculo perfecto usando */
+    border-radius: 12px;
+}
+
+.username {
+    margin: 10px 0 5px 0;
+    font-size: 1.5rem;
+    color: #1c1e21;
+}
+
+.bio {
+    color: #65676b;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* Botón de Likes */
+.interaccion {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.btn-like {
+    background-color: #f0f2f5;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: transform 0.2s;
+}
+
+.btn-like:hover {
+    transform: scale(1.05);
+    background-color: #e4e6eb;
+}
+
+/* Sección de Comentarios */
+.muro-comentarios h3 {
+    font-size: 1.1rem;
+    color: #1c1e21;
+    margin-bottom: 10px;
+}
+
+.form-comentario {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.form-comentario input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccd0d5;
+    border-radius: 8px;
+    outline: none;
+}
+
+.form-comentario button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.form-comentario button:hover {
+    background-color: #0056b3;
+}
+
+/* Lista de Comentarios en Muro */
+.lista-comentarios {
+    max-height: 200px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.comentario-item {
+    background-color: #f8f9fa;
+    padding: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #007bff;
+}
+
+.comentario-item p {
+    margin: 0 0 5px 0;
+    font-size: 0.9rem;
+    color: #050505;
+}
+
+.fecha {
+    font-size: 0.75rem;
+    color: #8a8d91;
+}
+
+.sin-comentarios {
+    text-align: center;
+    color: #8a8d91;
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   Selector de Perfiles Estilo App Moderna
+   ========================================= */
+.selector-perfiles {
+    display: flex;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 6px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.selector-perfiles a {
+    text-decoration: none;
+    color: #4e5d78;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.25s ease;
+}
+
+.selector-perfiles a:hover {
+    background: rgba(0, 123, 255, 0.08);
+    color: #007bff;
+    transform: translateY(-1px);
+}
+
+.selector-perfiles a:active {
+    transform: scale(0.95);
+}
+
+.selector-perfiles a.activo {
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+/* =========================================
+   RETO EXTRA: Colores Dinámicos
+   Completa los colores de fondo de cada perfil
+   ========================================= */
+
+/* Ejemplo: El perfil 1 tendrá un fondo verde claro */
+.tema-perfil-1 {
+    background-color: #e6fced; 
+}
+
+/* Reto 5: Ponle el color de fondo que quieras al Perfil 2 */
+.tema-perfil-2 {
+    
+}
+
+/* Reto 6: Ponle el color de fondo que quieras al Perfil 3 */
+.tema-perfil-3 {
+    
+}
